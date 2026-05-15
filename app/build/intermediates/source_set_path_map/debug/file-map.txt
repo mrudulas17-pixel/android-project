@@ -1,0 +1,42 @@
+com.example.kutirakushala.app-play-services-base-18.0.1-0 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\0ff7390e02a5e801c059611e8a20d6aa\transformed\play-services-base-18.0.1\res
+com.example.kutirakushala.app-play-services-auth-20.7.0-1 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\res
+com.example.kutirakushala.app-profileinstaller-1.3.0-2 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\res
+com.example.kutirakushala.app-core-1.12.0-3 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\23a95b0965cbf5629940b4ec61e8efef\transformed\core-1.12.0\res
+com.example.kutirakushala.app-fragment-1.3.6-4 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\27561767694041c0a63769290ca46af4\transformed\fragment-1.3.6\res
+com.example.kutirakushala.app-browser-1.4.0-5 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\2bb0035a9e82002ae70182472115cb32\transformed\browser-1.4.0\res
+com.example.kutirakushala.app-lifecycle-livedata-core-2.6.1-6 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\367baa2f6c62221b5f78a2004f9ed8ca\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.kutirakushala.app-lifecycle-runtime-2.6.1-7 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\38c954e066c35dd788d73dc49ef86553\transformed\lifecycle-runtime-2.6.1\res
+com.example.kutirakushala.app-lifecycle-viewmodel-savedstate-2.6.1-8 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\3f88243fedc4bbeac5959cf2606d92a4\transformed\lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.kutirakushala.app-transition-1.2.0-9 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\47d3c926399b9c7c3c725311b48a3959\transformed\transition-1.2.0\res
+com.example.kutirakushala.app-glide-4.16.0-10 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\5464d9c36c8cd0052a1400f93cc296e7\transformed\glide-4.16.0\res
+com.example.kutirakushala.app-annotation-experimental-1.3.0-11 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\59ef046ec4ff8b22cd2a023e65e93f9c\transformed\annotation-experimental-1.3.0\res
+com.example.kutirakushala.app-coordinatorlayout-1.1.0-12 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\5f5864a384b6385fbf65e18e3f910b07\transformed\coordinatorlayout-1.1.0\res
+com.example.kutirakushala.app-constraintlayout-2.1.4-13 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\61fd76149be041d6f5e87d6a33f5b94a\transformed\constraintlayout-2.1.4\res
+com.example.kutirakushala.app-core-runtime-2.2.0-14 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\6255e0720ccc4d46730f3ca0d110a18e\transformed\core-runtime-2.2.0\res
+com.example.kutirakushala.app-emoji2-1.2.0-15 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\777f5db7671745327e377d8c9cdda423\transformed\emoji2-1.2.0\res
+com.example.kutirakushala.app-lifecycle-process-2.6.1-16 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\852decd98b76a244d8bf8c1eb6a1c345\transformed\lifecycle-process-2.6.1\res
+com.example.kutirakushala.app-play-services-basement-18.2.0-17 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\85dd56605a17b97f12391452e1fd250f\transformed\play-services-basement-18.2.0\res
+com.example.kutirakushala.app-appcompat-resources-1.6.1-18 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\8c1a9e31d0ac97505659b9a6b3806805\transformed\appcompat-resources-1.6.1\res
+com.example.kutirakushala.app-material-1.11.0-19 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\8cd15e4d38e2950478f9dc602878d37d\transformed\material-1.11.0\res
+com.example.kutirakushala.app-firebase-common-20.4.2-20 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\res
+com.example.kutirakushala.app-emoji2-views-helper-1.2.0-21 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\930299a4a1a9794a84a9a67e08ea418c\transformed\emoji2-views-helper-1.2.0\res
+com.example.kutirakushala.app-core-ktx-1.12.0-22 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\96159bd1275cc5df69d7721aeea2dc74\transformed\core-ktx-1.12.0\res
+com.example.kutirakushala.app-cardview-1.0.0-23 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\a2e8d21110df95dbceb798735c0f9b6b\transformed\cardview-1.0.0\res
+com.example.kutirakushala.app-appcompat-1.6.1-24 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\a66bcdc6938e2d178fd8ab159175846f\transformed\appcompat-1.6.1\res
+com.example.kutirakushala.app-recyclerview-1.1.0-25 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\a68e7162858eb20c89489ce50e596edb\transformed\recyclerview-1.1.0\res
+com.example.kutirakushala.app-circleimageview-3.1.0-26 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\a9246bcb3f6d3120e36fa3a580cf97c4\transformed\circleimageview-3.1.0\res
+com.example.kutirakushala.app-activity-1.8.0-27 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\af27a2a80444d4a2a2eb4d0104a7f885\transformed\activity-1.8.0\res
+com.example.kutirakushala.app-lifecycle-viewmodel-2.6.1-28 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\be54646c6ee2ec2a484a9e3ebf49917e\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.kutirakushala.app-lifecycle-livedata-2.6.1-29 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c78230d1029ff95940f963dbaeb7dfcf\transformed\lifecycle-livedata-2.6.1\res
+com.example.kutirakushala.app-drawerlayout-1.1.1-30 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\d1b2b30a3a65e5be3e18c47207cbd7a1\transformed\drawerlayout-1.1.1\res
+com.example.kutirakushala.app-viewpager2-1.0.0-31 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\d70e04e68f447030f9b2abc1795e6d7b\transformed\viewpager2-1.0.0\res
+com.example.kutirakushala.app-startup-runtime-1.1.1-32 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\de210274020f7f4266bdd69b0a589bf3\transformed\startup-runtime-1.1.1\res
+com.example.kutirakushala.app-savedstate-1.2.1-33 C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\e5de2ca64f518bc5447580ca8b5fc512\transformed\savedstate-1.2.1\res
+com.example.kutirakushala.app-pngs-34 C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\build\generated\res\pngs\debug
+com.example.kutirakushala.app-res-35 C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\build\generated\res\processDebugGoogleServices
+com.example.kutirakushala.app-resValues-36 C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\build\generated\res\resValues\debug
+com.example.kutirakushala.app-packageDebugResources-37 C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.kutirakushala.app-packageDebugResources-38 C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.kutirakushala.app-merged_res-39 C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\build\intermediates\merged_res\debug
+com.example.kutirakushala.app-debug-40 C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\debug\res
+com.example.kutirakushala.app-main-41 C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\res

@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.kutirakushala.app-mergeDebugResources-38:/layout/activity_wholesale_cart.xml",
+        "source": "com.example.kutirakushala.app-main-41:/layout/activity_wholesale_cart.xml"
+    },
+    {
+        "merged": "com.example.kutirakushala.app-mergeDebugResources-38:/layout/activity_profile_edit.xml",
+        "source": "com.example.kutirakushala.app-main-41:/layout/activity_profile_edit.xml"
+    },
+    {
+        "merged": "com.example.kutirakushala.app-mergeDebugResources-38:/layout/activity_home.xml",
+        "source": "com.example.kutirakushala.app-main-41:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.kutirakushala.app-mergeDebugResources-38:/layout/activity_ai_helper.xml",
+        "source": "com.example.kutirakushala.app-main-41:/layout/activity_ai_helper.xml"
+    },
+    {
+        "merged": "com.example.kutirakushala.app-mergeDebugResources-38:/layout/activity_business_profile.xml",
+        "source": "com.example.kutirakushala.app-main-41:/layout/activity_business_profile.xml"
+    },
+    {
+        "merged": "com.example.kutirakushala.app-mergeDebugResources-38:/layout/item_cart_card.xml",
+        "source": "com.example.kutirakushala.app-main-41:/layout/item_cart_card.xml"
+    },
+    {
+        "merged": "com.example.kutirakushala.app-mergeDebugResources-38:/layout/activity_auth.xml",
+        "source": "com.example.kutirakushala.app-main-41:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "com.example.kutirakushala.app-mergeDebugResources-38:/layout/item_product_card.xml",
+        "source": "com.example.kutirakushala.app-main-41:/layout/item_product_card.xml"
+    },
+    {
+        "merged": "com.example.kutirakushala.app-mergeDebugResources-38:/layout/item_business_card.xml",
+        "source": "com.example.kutirakushala.app-main-41:/layout/item_business_card.xml"
+    }
+]

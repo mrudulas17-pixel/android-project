@@ -1,0 +1,373 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.kutirakushala"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:5:5-79
+12-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.CALL_PHONE" />
+13-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:6:5-69
+13-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:6:22-66
+14
+15    <permission
+15-->[androidx.core:core:1.12.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\23a95b0965cbf5629940b4ec61e8efef\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+16        android:name="com.example.kutirakushala.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.12.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\23a95b0965cbf5629940b4ec61e8efef\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.12.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\23a95b0965cbf5629940b4ec61e8efef\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.example.kutirakushala.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.12.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\23a95b0965cbf5629940b4ec61e8efef\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.12.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\23a95b0965cbf5629940b4ec61e8efef\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:8:5-44:19
+22        android:name="com.example.kutirakushala.KutiraApplication"
+22-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:9:9-42
+23        android:allowBackup="true"
+23-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:10:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.12.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\23a95b0965cbf5629940b4ec61e8efef\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:label="Kutira-Kushala"
+27-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:11:9-39
+28        android:supportsRtl="true"
+28-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:12:9-35
+29        android:testOnly="true"
+30        android:theme="@style/Theme.KutiraKushala" >
+30-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:13:9-51
+31        <activity
+31-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:15:9-23:20
+32            android:name="com.example.kutirakushala.HomeActivity"
+32-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:16:13-41
+33            android:exported="true"
+33-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:17:13-36
+34            android:windowSoftInputMode="adjustPan" >
+34-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:18:13-52
+35            <intent-filter>
+35-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:19:13-22:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:20:17-69
+36-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:20:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:21:17-77
+38-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:21:27-74
+39            </intent-filter>
+40        </activity>
+41        <activity
+41-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:25:9-27:40
+42            android:name="com.example.kutirakushala.BusinessProfileActivity"
+42-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:26:13-52
+43            android:exported="false" />
+43-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:27:13-37
+44        <activity
+44-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:29:9-31:40
+45            android:name="com.example.kutirakushala.ProfileEditActivity"
+45-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:30:13-48
+46            android:exported="false" />
+46-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:31:13-37
+47        <activity
+47-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:33:9-35:40
+48            android:name="com.example.kutirakushala.AuthActivity"
+48-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:34:13-41
+49            android:exported="false" />
+49-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:35:13-37
+50        <activity
+50-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:37:9-39:40
+51            android:name="com.example.kutirakushala.WholesaleCartActivity"
+51-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:38:13-50
+52            android:exported="false" />
+52-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:39:13-37
+53        <activity
+53-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:41:9-43:40
+54            android:name="com.example.kutirakushala.AiHelperActivity"
+54-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:42:13-45
+55            android:exported="false" />
+55-->C:\Users\shrav\Downloads\Antigravity 2\Antigravity 2\app\src\main\AndroidManifest.xml:43:13-37
+56
+57        <service
+57-->[com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\dc2e6e44dce8dd2a5465ff07302f188b\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:9:9-15:19
+58            android:name="com.google.firebase.components.ComponentDiscoveryService"
+58-->[com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\dc2e6e44dce8dd2a5465ff07302f188b\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:10:13-84
+59            android:directBootAware="true"
+59-->[com.google.firebase:firebase-common:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\AndroidManifest.xml:32:13-43
+60            android:exported="false" >
+60-->[com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\dc2e6e44dce8dd2a5465ff07302f188b\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:11:13-37
+61            <meta-data
+61-->[com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\dc2e6e44dce8dd2a5465ff07302f188b\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:12:13-14:85
+62                android:name="com.google.firebase.components:com.google.firebase.storage.ktx.FirebaseStorageLegacyRegistrar"
+62-->[com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\dc2e6e44dce8dd2a5465ff07302f188b\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:13:17-125
+63                android:value="com.google.firebase.components.ComponentRegistrar" />
+63-->[com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\dc2e6e44dce8dd2a5465ff07302f188b\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:14:17-82
+64            <meta-data
+64-->[com.google.firebase:firebase-firestore-ktx:24.10.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\6507743ac15c5edfd4f84823a6f763e4\transformed\firebase-firestore-ktx-24.10.0\AndroidManifest.xml:12:13-14:85
+65                android:name="com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar"
+65-->[com.google.firebase:firebase-firestore-ktx:24.10.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\6507743ac15c5edfd4f84823a6f763e4\transformed\firebase-firestore-ktx-24.10.0\AndroidManifest.xml:13:17-129
+66                android:value="com.google.firebase.components.ComponentRegistrar" />
+66-->[com.google.firebase:firebase-firestore-ktx:24.10.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\6507743ac15c5edfd4f84823a6f763e4\transformed\firebase-firestore-ktx-24.10.0\AndroidManifest.xml:14:17-82
+67            <meta-data
+67-->[com.google.firebase:firebase-auth-ktx:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\ca0716db797613ed282af92353952ab1\transformed\firebase-auth-ktx-22.3.0\AndroidManifest.xml:11:13-13:85
+68                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+68-->[com.google.firebase:firebase-auth-ktx:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\ca0716db797613ed282af92353952ab1\transformed\firebase-auth-ktx-22.3.0\AndroidManifest.xml:12:17-119
+69                android:value="com.google.firebase.components.ComponentRegistrar" />
+69-->[com.google.firebase:firebase-auth-ktx:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\ca0716db797613ed282af92353952ab1\transformed\firebase-auth-ktx-22.3.0\AndroidManifest.xml:13:17-82
+70            <meta-data
+70-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\f015da065aa4fa8e2e58d9ee573e0c05\transformed\firebase-storage-20.3.0\AndroidManifest.xml:30:13-32:85
+71                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+71-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\f015da065aa4fa8e2e58d9ee573e0c05\transformed\firebase-storage-20.3.0\AndroidManifest.xml:31:17-118
+72                android:value="com.google.firebase.components.ComponentRegistrar" />
+72-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\f015da065aa4fa8e2e58d9ee573e0c05\transformed\firebase-storage-20.3.0\AndroidManifest.xml:32:17-82
+73            <meta-data
+73-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\f015da065aa4fa8e2e58d9ee573e0c05\transformed\firebase-storage-20.3.0\AndroidManifest.xml:33:13-35:85
+74                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+74-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\f015da065aa4fa8e2e58d9ee573e0c05\transformed\firebase-storage-20.3.0\AndroidManifest.xml:34:17-107
+75                android:value="com.google.firebase.components.ComponentRegistrar" />
+75-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\f015da065aa4fa8e2e58d9ee573e0c05\transformed\firebase-storage-20.3.0\AndroidManifest.xml:35:17-82
+76            <meta-data
+76-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c94d5a3767c8915e60ecd4e2f66ac8b5\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:17:13-19:85
+77                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+77-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c94d5a3767c8915e60ecd4e2f66ac8b5\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:18:17-122
+78                android:value="com.google.firebase.components.ComponentRegistrar" />
+78-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c94d5a3767c8915e60ecd4e2f66ac8b5\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:19:17-82
+79            <meta-data
+79-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c94d5a3767c8915e60ecd4e2f66ac8b5\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:20:13-22:85
+80                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+80-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c94d5a3767c8915e60ecd4e2f66ac8b5\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:21:17-111
+81                android:value="com.google.firebase.components.ComponentRegistrar" />
+81-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c94d5a3767c8915e60ecd4e2f66ac8b5\transformed\firebase-firestore-24.10.0\AndroidManifest.xml:22:17-82
+82            <meta-data
+82-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:69:13-71:85
+83                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+83-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:70:17-109
+84                android:value="com.google.firebase.components.ComponentRegistrar" />
+84-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:71:17-82
+85            <meta-data
+85-->[com.google.firebase:firebase-appcheck:17.1.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c9b063c47626781460f4f5e055e65271\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:25:13-27:85
+86                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+86-->[com.google.firebase:firebase-appcheck:17.1.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c9b063c47626781460f4f5e055e65271\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:26:17-120
+87                android:value="com.google.firebase.components.ComponentRegistrar" />
+87-->[com.google.firebase:firebase-appcheck:17.1.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c9b063c47626781460f4f5e055e65271\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:27:17-82
+88            <meta-data
+88-->[com.google.firebase:firebase-appcheck:17.1.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c9b063c47626781460f4f5e055e65271\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:28:13-30:85
+89                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+89-->[com.google.firebase:firebase-appcheck:17.1.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c9b063c47626781460f4f5e055e65271\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:29:17-117
+90                android:value="com.google.firebase.components.ComponentRegistrar" />
+90-->[com.google.firebase:firebase-appcheck:17.1.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\c9b063c47626781460f4f5e055e65271\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:30:17-82
+91            <meta-data
+91-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\d70830fd0f758971b4400d5d6e8c6a3f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:12:13-14:85
+92                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+92-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\d70830fd0f758971b4400d5d6e8c6a3f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:13:17-116
+93                android:value="com.google.firebase.components.ComponentRegistrar" />
+93-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\d70830fd0f758971b4400d5d6e8c6a3f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:14:17-82
+94            <meta-data
+94-->[com.google.firebase:firebase-common:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\AndroidManifest.xml:35:13-37:85
+95                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+95-->[com.google.firebase:firebase-common:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\AndroidManifest.xml:36:17-109
+96                android:value="com.google.firebase.components.ComponentRegistrar" />
+96-->[com.google.firebase:firebase-common:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\AndroidManifest.xml:37:17-82
+97        </service>
+98
+99        <activity
+99-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:29:9-46:20
+100            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+100-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:30:13-80
+101            android:excludeFromRecents="true"
+101-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:31:13-46
+102            android:exported="true"
+102-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:32:13-36
+103            android:launchMode="singleTask"
+103-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:33:13-44
+104            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+104-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:34:13-72
+105            <intent-filter>
+105-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:35:13-45:29
+106                <action android:name="android.intent.action.VIEW" />
+106-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:36:17-69
+106-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:36:25-66
+107
+108                <category android:name="android.intent.category.DEFAULT" />
+108-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:38:17-76
+108-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:38:27-73
+109                <category android:name="android.intent.category.BROWSABLE" />
+109-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:39:17-78
+109-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:39:27-75
+110
+111                <data
+111-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:41:17-44:51
+112                    android:host="firebase.auth"
+112-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:42:21-49
+113                    android:path="/"
+113-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:43:21-37
+114                    android:scheme="genericidp" />
+114-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:44:21-48
+115            </intent-filter>
+116        </activity>
+117        <activity
+117-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:47:9-64:20
+118            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+118-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:48:13-79
+119            android:excludeFromRecents="true"
+119-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:49:13-46
+120            android:exported="true"
+120-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:50:13-36
+121            android:launchMode="singleTask"
+121-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:51:13-44
+122            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+122-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:52:13-72
+123            <intent-filter>
+123-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:53:13-63:29
+124                <action android:name="android.intent.action.VIEW" />
+124-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:36:17-69
+124-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:36:25-66
+125
+126                <category android:name="android.intent.category.DEFAULT" />
+126-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:38:17-76
+126-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:38:27-73
+127                <category android:name="android.intent.category.BROWSABLE" />
+127-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:39:17-78
+127-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:39:27-75
+128
+129                <data
+129-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:41:17-44:51
+130                    android:host="firebase.auth"
+130-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:42:21-49
+131                    android:path="/"
+131-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:43:21-37
+132                    android:scheme="recaptcha" />
+132-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\89bb12863620f1fd431680e7b71315b1\transformed\firebase-auth-22.3.0\AndroidManifest.xml:44:21-48
+133            </intent-filter>
+134        </activity>
+135
+136        <provider
+136-->[com.google.firebase:firebase-common:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\AndroidManifest.xml:23:9-28:39
+137            android:name="com.google.firebase.provider.FirebaseInitProvider"
+137-->[com.google.firebase:firebase-common:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\AndroidManifest.xml:24:13-77
+138            android:authorities="com.example.kutirakushala.firebaseinitprovider"
+138-->[com.google.firebase:firebase-common:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\AndroidManifest.xml:25:13-72
+139            android:directBootAware="true"
+139-->[com.google.firebase:firebase-common:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\AndroidManifest.xml:26:13-43
+140            android:exported="false"
+140-->[com.google.firebase:firebase-common:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\AndroidManifest.xml:27:13-37
+141            android:initOrder="100" />
+141-->[com.google.firebase:firebase-common:20.4.2] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\9021cedf3a2ee0ab5ceee685355ae03d\transformed\firebase-common-20.4.2\AndroidManifest.xml:28:13-36
+142
+143        <activity
+143-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+144            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+144-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+145            android:excludeFromRecents="true"
+145-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+146            android:exported="false"
+146-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+147            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+147-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+148        <!--
+149            Service handling Google Sign-In user revocation. For apps that do not integrate with
+150            Google Sign-In, this service will never be started.
+151        -->
+152        <service
+152-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+153            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+153-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+154            android:exported="true"
+154-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+155            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+155-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+156            android:visibleToInstantApps="true" />
+156-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\10f5e7c9781734b60c7096d8ea28c611\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+157
+158        <activity
+158-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\0ff7390e02a5e801c059611e8a20d6aa\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+159            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+159-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\0ff7390e02a5e801c059611e8a20d6aa\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+160            android:exported="false"
+160-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\0ff7390e02a5e801c059611e8a20d6aa\transformed\play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+161            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+161-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\0ff7390e02a5e801c059611e8a20d6aa\transformed\play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+162
+163        <meta-data
+163-->[com.google.android.gms:play-services-basement:18.2.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\85dd56605a17b97f12391452e1fd250f\transformed\play-services-basement-18.2.0\AndroidManifest.xml:21:9-23:69
+164            android:name="com.google.android.gms.version"
+164-->[com.google.android.gms:play-services-basement:18.2.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\85dd56605a17b97f12391452e1fd250f\transformed\play-services-basement-18.2.0\AndroidManifest.xml:22:13-58
+165            android:value="@integer/google_play_services_version" />
+165-->[com.google.android.gms:play-services-basement:18.2.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\85dd56605a17b97f12391452e1fd250f\transformed\play-services-basement-18.2.0\AndroidManifest.xml:23:13-66
+166
+167        <provider
+167-->[androidx.emoji2:emoji2:1.2.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\777f5db7671745327e377d8c9cdda423\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+168            android:name="androidx.startup.InitializationProvider"
+168-->[androidx.emoji2:emoji2:1.2.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\777f5db7671745327e377d8c9cdda423\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+169            android:authorities="com.example.kutirakushala.androidx-startup"
+169-->[androidx.emoji2:emoji2:1.2.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\777f5db7671745327e377d8c9cdda423\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+170            android:exported="false" >
+170-->[androidx.emoji2:emoji2:1.2.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\777f5db7671745327e377d8c9cdda423\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+171            <meta-data
+171-->[androidx.emoji2:emoji2:1.2.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\777f5db7671745327e377d8c9cdda423\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+172                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+172-->[androidx.emoji2:emoji2:1.2.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\777f5db7671745327e377d8c9cdda423\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+173                android:value="androidx.startup" />
+173-->[androidx.emoji2:emoji2:1.2.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\777f5db7671745327e377d8c9cdda423\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+174            <meta-data
+174-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\852decd98b76a244d8bf8c1eb6a1c345\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+175                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+175-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\852decd98b76a244d8bf8c1eb6a1c345\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+176                android:value="androidx.startup" />
+176-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\852decd98b76a244d8bf8c1eb6a1c345\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+177            <meta-data
+177-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+178                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+178-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+179                android:value="androidx.startup" />
+179-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+180        </provider>
+181
+182        <receiver
+182-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+183            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+183-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+184            android:directBootAware="false"
+184-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+185            android:enabled="true"
+185-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+186            android:exported="true"
+186-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+187            android:permission="android.permission.DUMP" >
+187-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+188            <intent-filter>
+188-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+189                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+189-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+189-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+190            </intent-filter>
+191            <intent-filter>
+191-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+192                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+192-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+192-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+193            </intent-filter>
+194            <intent-filter>
+194-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+195                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+195-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+195-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+196            </intent-filter>
+197            <intent-filter>
+197-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+198                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+198-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+198-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\shrav\.gradle\caches\9.0-milestone-1\transforms\1dbfc74c2c557f0ea1cca6f2894949be\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+199            </intent-filter>
+200        </receiver>
+201    </application>
+202
+203</manifest>

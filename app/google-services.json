@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "997334420408",
+    "project_id": "kutira-kushala-54521",
+    "storage_bucket": "kutira-kushala-54521.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:997334420408:android:9b7d0ac4ae3476f2081d4d",
+        "android_client_info": {
+          "package_name": "com.example.kutirakushala"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "997334420408-661tongidhga9bl3l5qb689h4kug0ce3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3pRgtAL1NNLMW2YB-uPZOASbsYqkEZ3g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "997334420408-661tongidhga9bl3l5qb689h4kug0ce3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

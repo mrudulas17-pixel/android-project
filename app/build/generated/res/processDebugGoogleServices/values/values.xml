@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">997334420408-661tongidhga9bl3l5qb689h4kug0ce3.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">997334420408</string>
+    <string name="google_api_key" translatable="false">AIzaSyC3pRgtAL1NNLMW2YB-uPZOASbsYqkEZ3g</string>
+    <string name="google_app_id" translatable="false">1:997334420408:android:9b7d0ac4ae3476f2081d4d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyC3pRgtAL1NNLMW2YB-uPZOASbsYqkEZ3g</string>
+    <string name="google_storage_bucket" translatable="false">kutira-kushala-54521.firebasestorage.app</string>
+    <string name="project_id" translatable="false">kutira-kushala-54521</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="card_white">#FFFFFF</color>
+    <color name="chip_selected_bg">#2D5A27</color>
+    <color name="chip_unselected_bg">#C8E6C9</color>
+    <color name="colorBackground">@color/cream_bg</color>
+    <color name="colorError">#B00020</color>
+    <color name="colorOnBackground">@color/text_primary</color>
+    <color name="colorOnError">@color/card_white</color>
+    <color name="colorOnPrimary">@color/card_white</color>
+    <color name="colorOnSecondary">@color/card_white</color>
+    <color name="colorOnSurface">@color/text_primary</color>
+    <color name="colorPrimary">@color/terracotta</color>
+    <color name="colorPrimaryVariant">@color/terracotta_dark</color>
+    <color name="colorSecondary">@color/forest_green</color>
+    <color name="colorSecondaryVariant">@color/sage_light</color>
+    <color name="colorSurface">@color/card_white</color>
+    <color name="cream_bg">#F5F0E8</color>
+    <color name="forest_green">#2D5A27</color>
+    <color name="green_light_bg">#F0F7F0</color>
+    <color name="input_border">#C0622F</color>
+    <color name="red_light_bg">#FFF0F0</color>
+    <color name="sage_light">#C8E6C9</color>
+    <color name="terracotta">#8B3A2A</color>
+    <color name="terracotta_dark">#7B3020</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <string name="app_name">Kutira-Kushala</string>
+    <string name="default_web_client_id" translatable="false">997334420408-661tongidhga9bl3l5qb689h4kug0ce3.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">997334420408</string>
+    <string name="google_api_key" translatable="false">AIzaSyC3pRgtAL1NNLMW2YB-uPZOASbsYqkEZ3g</string>
+    <string name="google_app_id" translatable="false">1:997334420408:android:9b7d0ac4ae3476f2081d4d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyC3pRgtAL1NNLMW2YB-uPZOASbsYqkEZ3g</string>
+    <string name="google_storage_bucket" translatable="false">kutira-kushala-54521.firebasestorage.app</string>
+    <string name="project_id" translatable="false">kutira-kushala-54521</string>
+    <style name="Theme.KutiraKushala" parent="Theme.MaterialComponents.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        
+        <item name="android:statusBarColor">@color/colorPrimaryVariant</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+</resources>
